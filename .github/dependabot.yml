@@ -1,0 +1,18 @@
+# Opens a pull request when a gem or GitHub Action has an update.
+# Each PR is built and link-checked by the Pages workflow; merge it if the check is green.
+version: 2
+updates:
+  - package-ecosystem: bundler
+    directory: "/"
+    schedule:
+      interval: monthly
+    groups:
+      gems:
+        patterns: ["*"]
+  - package-ecosystem: github-actions
+    directory: "/"
+    schedule:
+      interval: monthly
+    groups:
+      actions:
+        patterns: ["*"]
