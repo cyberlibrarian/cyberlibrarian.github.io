@@ -6,15 +6,9 @@ subtitle: "Multiple campaigns, actors, and malware: all impersonating popular so
 authors: [michael]
 categories: [Blog]
 #image: assets/images/2020-08-03_Incident-Response.png
-#youtube: Rdh0pXzout8
 tags: [DFIR,CTI,Incident Response]
 date: 2023-01-29 00:00:00
-#mp3_file: assets/mp3/2020-07-30_Threat_Intelligence.mp3
 #summary: The Cybersecurity Librarian provides an imperfect summary of how to perform a quick and dirty Incident Response focused on PC forensics. It is better to be prepared but sometimes we have to begin before we are ready.
-#duration: "01:33:26" #audio length in min
-#length: "87460302" #filesize in byte
-#explicit: "no" #other option is no
-#block: "no" #means is shown in itunes
 ---
 # Exploring the Google Malvertising Campaigns Impersonating Popular Software
 

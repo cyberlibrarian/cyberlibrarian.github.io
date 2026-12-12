@@ -4,17 +4,13 @@ title:  "Advice on Resumes and Cover Letters"
 authors: [michael, moro]
 categories: [ Moro and Mike ]
 image: assets/images/2020-05-08.png
-youtube: yfUy0xxd2k4
 tags: [careers, podcast, livestream, professional development,job hunting, networking]
 date: 2020-05-08 19:00:00
-mp3_file: 2020-05-08_Resumes_and_Cover_Letters.mp3
 summary: Moro and Mike and guest Jim Clark provide advice on Resumes and Cover Letters
-duration: "01:59:38" #audio length in min
-length: "86137774" #filesize in byte
-explicit: "no" #other option is no
-block: "no" #means is shown in itunes
 ---
-This article is a companion piece for a YouTube Live stream hosted by myself and Moro Arakaki on May 8, 2020 @7 PM MDT. <https://youtu.be/yfUy0xxd2k4>
+> _This post accompanied a livestream on my YouTube channel, which has since closed. The recording is no longer available._
+
+This article is a companion piece for a YouTube Live stream hosted by myself and Moro Arakaki on May 8, 2020 @7 PM MDT.
 
 Recently, I found myself struggling to find a new job. For months, my experience was difficult. Despite decades of experience, two degrees, multiple professional credentials, and extensive training... I was not getting noticed. Not only did I not find a job after many months of trying, I did not have a single interview, and did not have anyone looking at my LinkedIn profile. I felt like I was screaming my resume into the void.
 
@@ -34,7 +30,7 @@ Step-by-Step here is what I did:
 
 This article is my effort to share what I learned about Resumes and Cover Letters. I will post other articles about other things I did and learned in coming weeks.
 
-[![thumbnail for {{page.title}} youtube video]({{page.image | relative_url}})](https://youtu.be/{{page.youtube}} "{{page.title}}")
+![thumbnail for {{page.title}}]({{page.image | relative_url}})
 
 # Summary of what I learned
 TLDR; This is what I learned in short:

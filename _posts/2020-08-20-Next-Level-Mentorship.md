@@ -4,16 +4,11 @@ title:  "Next Level Mentorship"
 authors: [michael,moro]
 categories: [Moro and Mike]
 image: assets/images/2020-08-20.png
-youtube: pNHP_uusl1g
 tags: [featured, leadership, mentoring, mentorship, career development, careers]
 date: 2020-08-20 19:00:00
-mp3_file: 2020-08-20_Next_Level_Mentorship.mp3
-duration: "01:27:2" #audio length in min
-length: "81781908" #filesize in byte
 summary: Moro and Mike are joined by guest Patti Blackstaffe to discuss how to take mentorship to the next level in your career.
-explicit: "no" #other option is no
-block: "no" #means is shown in itunes
 ---
+> _This post accompanied a livestream on my YouTube channel, which has since closed. The recording is no longer available._
 
 Moro & Mike will be joined by [Patti Blackstaffe C.P.C, (she/her/hers)](https://www.linkedin.com/in/pattiblackstaffe/) to discuss mentorship.
 
@@ -23,7 +18,7 @@ Cybersecurity lacks the same tradition of mentorship found in other established 
 
 Join as we learn from Patti's experience, and take your LIVE questions.
 
-[![thumbnail for {{page.title}} youtube video]({{page.image | relative_url}})](https://youtu.be/{{page.youtube}} "{{page.title}}")
+![thumbnail for {{page.title}}]({{page.image | relative_url}})
 
 # References
 

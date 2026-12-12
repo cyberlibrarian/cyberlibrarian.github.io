@@ -6,15 +6,9 @@ subtitle: "Performing live incident response before you are not ready"
 authors: [michael]
 categories: [Blog]
 image: assets/images/2020-08-03_Incident-Response.png
-#youtube: Rdh0pXzout8
 tags: [DFIR,cybersecurity,Incident Response]
 date: 2020-08-03 17:00:00
-#mp3_file: assets/mp3/2020-07-30_Threat_Intelligence.mp3
 summary: The Cybersecurity Librarian provides an imperfect summary of how to perform a quick and dirty Incident Response focused on PC forensics. It is better to be prepared but sometimes we have to begin before we are ready.
-#duration: "01:33:26" #audio length in min
-#length: "87460302" #filesize in byte
-explicit: "no" #other option is no
-block: "no" #means is shown in itunes
 ---
 # ARTICLE IS WORK IN PROGRESS NOT PUBLISHED
 

@@ -4,9 +4,10 @@ title:  "Docker Homelab for Cybersecurity"
 authors: [michael]
 categories: [ Technical Tuesday ]
 image: assets/images/2020-06-23.png
-youtube: xSO4UEx4NUA
 tags: [docker,homelab,cybersecurity]
 ---
+> _This post accompanied a livestream on my YouTube channel, which has since closed. The recording is no longer available._
+
 In this livestream I explain how to use Docker for Windows to create a cybersecurity Homelab. 
 
 One of the most widely use methods of learning cybersecurity is to create a "homelab": simple, inexpensive, software and hardware to test cybersecurity defense and simulate attacks.
@@ -21,4 +22,4 @@ As with all Technical Tuesday livestreams, I will be "flying by the seat of my p
 
 Let's see how far we can get!
 
-[![thumbnail for {{page.title}} youtube video]({{page.image | relative_url}})](https://youtu.be/{{page.youtube}} "{{page.title}}")
+![thumbnail for {{page.title}}]({{page.image | relative_url}})

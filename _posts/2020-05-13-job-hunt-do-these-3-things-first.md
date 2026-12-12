@@ -4,16 +4,17 @@ title:  "Job Hunt? Do these 3 thing first"
 authors: [michael,moro]
 categories: [ Moro and Mike ]
 image: assets/images/2020-05-15.png
-youtube: DgBer_nb2no
 tags: [featured,Job Hunting, Networking]
 ---
-This is a companion article to a YouTube Livestream on Fri May 15, 2020 on using social networking in a job search. Check it out here: <https://youtu.be/DgBer_nb2no>
+> _This post accompanied a livestream on my YouTube channel, which has since closed. The recording is no longer available._
+
+This is a companion article to a YouTube Livestream on Fri May 15, 2020 on using social networking in a job search.
 
 I recently found myself hunting for a job and realizing that... I had NO IDEA what I was doing. Despite decades of experience in my field, multiple degrees and certifications, and a healthy reputation I had no job offers, no interviews, and nobody was even looking at my LinkedIn profile.
 
 But after I got over the frustration and depression, I turned that into a learning experience. I asked friends for advice, I took courses on job hunting, resume writing, and interviewing, and I took new action. I ended up turning things around and I learned a lot.
 
-[![thumbnail for {{page.title}} youtube video]({{page.image | relative_url}})](https://youtu.be/{{page.youtube}} "{{page.title}}")
+![thumbnail for {{page.title}}]({{page.image | relative_url}})
 
 Here are the 3 things I wish I had done as soon as I started my job hunt:
 

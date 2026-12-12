@@ -4,14 +4,15 @@ title:  "NEW Windows 10 Packet Sniffer"
 authors: [michael]
 categories: [ Technical Tuesday ]
 image: assets/images/2020-05-19.png
-youtube: 1sJSKWkhh7k
 tags: [featured,windows,windows10,packet-sniffer,pktmon]
 ---
+> _This post accompanied a livestream on my YouTube channel, which has since closed. The recording is no longer available._
+
 This Tuesday I will demonstrate "pktmon" the new Windows 10 packet sniffer. It is built-in to the latest release of Windows 10 and promised to be the new great way to get packet captures.
 
 It won't replace Wireshark for decoding packets and it does not yet have real-time support but the filter system is useful.
 
-[![thumbnail for {{page.title}} youtube video]({{page.image | relative_url}})](https://youtu.be/{{page.youtube}} "{{page.title}}")
+![thumbnail for {{page.title}}]({{page.image | relative_url}})
 
 Bleeping Computer has an article that explores pktmon's commands and use:      
   <https://www.bleepingcomputer.com/news/microsoft/windows-10-quietly-got-a-built-in-network-sniffer-how-to-use/>
