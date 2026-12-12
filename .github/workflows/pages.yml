@@ -30,6 +30,8 @@ jobs:
         run: bundle exec jekyll build
         env:
           JEKYLL_ENV: production
+      - name: Check internal links and images
+        run: bundle exec htmlproofer _site --disable-external --no-enforce-https
       - if: github.event_name != 'pull_request'
         uses: actions/upload-pages-artifact@v5
 

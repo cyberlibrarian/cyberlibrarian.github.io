@@ -20,3 +20,8 @@ gem "webrick"
 
 # No longer bundled with Ruby 3.4+, still required by Liquid 4
 gem "bigdecimal"
+
+# Link checking (used by the CI workflow): bundle exec htmlproofer _site --disable-external
+group :test do
+  gem "html-proofer", "~> 5.0"
+end
