@@ -32,6 +32,8 @@ jobs:
           JEKYLL_ENV: production
       - name: Check internal links and images
         run: bundle exec htmlproofer _site --disable-external --no-enforce-https
+        env:
+          LC_ALL: C.UTF-8 # html-proofer skips pages it can't decode under a non-UTF-8 locale
       - if: github.event_name != 'pull_request'
         uses: actions/upload-pages-artifact@v5
 
