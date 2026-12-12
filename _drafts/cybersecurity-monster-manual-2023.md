@@ -5,15 +5,9 @@ subtitle: "Know YOUR Enemy"
 authors: [michael]
 categories: [Cybersecurity Awareness Month]
 image: assets/images/2023-10-31.png
-youtube: 
 tags: [cybersecurity-awareness-month]
 date: 2023-10-31 00:00:00
-mp3_file: 2023-10-31_Cybersecurity_Monster_Manual_2023.mp3
 summary: Which cyberspace monsters are the scariest? That depends on who you are. In this presentation I will review the threat actors that were the most concerning so far in 2023 but with a twist. The ones that should scare you are the ones that should scare your company. There is a big difference between the monsters that target organizations and those that target individuals... and which has the biggest economic impact may shock you!
-duration: "01:39:36" #audio length in min
-length: "93233572" #filesize in byte
-explicit: "no" #other option is no
-block: "no" #means is shown in itunes
 ---
 
 1. BEC

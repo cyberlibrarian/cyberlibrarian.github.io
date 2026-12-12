@@ -4,9 +4,10 @@ title:  "Kali Linux in Docker"
 authors: [michael]
 categories: [ Technical Tuesday ]
 image: assets/images/2020-06-02.png
-youtube: 62Yt-AU-2Dc
 tags: [docker,vagrant,ansible,livestream]
 ---
+> _This post accompanied a livestream on my YouTube channel, which has since closed. The recording is no longer available._
+
 In this livestream I will show how I run Kali Linux in a Docker Container on Docker for Windows. It helps me get the best of both worlds, and I don't need to maintain a VM.
 
 I will be joined by Neil Stewart who will explain how he does similar tasks using VMs with Vagrant and Ansible, and we will discuss a comparison of the two methods.
@@ -19,4 +20,4 @@ I will show:
 -how to move data to/from your windows folders
 -how to make a customer Kali-based container when you want a pre-built container with custom tools and programs
 
-[![thumbnail for {{page.title}} youtube video]({{page.image | relative_url}})](https://youtu.be/{{page.youtube}} "{{page.title}}")
+![thumbnail for {{page.title}}]({{page.image | relative_url}})

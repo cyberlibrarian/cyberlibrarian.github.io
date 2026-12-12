@@ -5,16 +5,11 @@ subtitle: "For Job Seekers and Hiring Managers"
 authors: [michael,moro]
 categories: [Moro and Mike]
 image: assets/images/2020-08-06.png
-youtube: Rdh0pXzout8
 tags: [featured, youtube, livestream, cybersecurity, leadership, careers, job hunting, management, emotional intelligence, rejection, hiring, management, recruiting]
 date: 2020-08-06 19:00:00
-mp3_file: 2020-08-06_Handling_Rejection.mp3
 summary: Moro and Mike interview HR Professional Emilie Vincent about how job seekers and hiring managers can handle rejection better, provide meaningful feedback, and improve the hiring process.
-duration: "01:27:16" #audio length in min
-length: "81692047" #filesize in byte
-explicit: "no" #other option is no
-block: "no" #means is shown in itunes
 ---
+> _This post accompanied a livestream on my YouTube channel, which has since closed. The recording is no longer available._
 
 In this livestream we are joined by [Emilie Vincent, RPR](https://www.linkedin.com/in/emilievincentyyc/) to discuss how to deal with rejection both as a job seeker and as a hiring manager. Emilie is known for her deliberate and thoughtful approach to providing feedback to job candidates and for advising hiring managers and on how to be more actively involved in the hiring process.
 
@@ -36,7 +31,7 @@ As always we will take your LIVE Questions and answer them!
 
 Join us Thu Aug 6 at 7 PM MDT.
 
-[![thumbnail for {{page.title}} youtube video]({{page.image | relative_url}})](https://youtu.be/{{page.youtube}} "{{page.title}}")
+![thumbnail for {{page.title}}]({{page.image | relative_url}})
 
 
 ## References

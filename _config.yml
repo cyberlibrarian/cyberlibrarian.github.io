@@ -17,9 +17,6 @@ paginate_path: "/blog/page:num"
 # custom Variables for my site
 favicon: 'favicon.ico'
 lang: en-us
-cdn:
-    url: 'https://cdn.library.cyberlibrarian.ca'
-    mm_path: 'moro-and-mike'
 
 # minima
 minima:

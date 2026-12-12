@@ -5,16 +5,12 @@ subtitle: "We let them ask you anything"
 authors: [michael,moro]
 categories: [Moro and Mike]
 image: assets/images/2020-07-23.png
-youtube: NopjYght8vQ
 tags: [featured, youtube, livestream, cybersecurity, career-development, students]
 date: 2020-07-23 19:00:00
-mp3_file: 2020-07-23_students.mp3
 summary: Student Leaders Emily and Alex host the show and interview Moro, Mike, and a panel of experts about careers in Cybersecurity
-duration: "02:03:14" #audio length in min
-length: "88734765" #filesize in byte
-explicit: "no" #other option is no
-block: "no" #means is shown in itunes
 ---
+> _This post accompanied a livestream on my YouTube channel, which has since closed. The recording is no longer available._
+
 This livestream will be hosted by Alexandra Tenney and Emily Baird from the University of Calgary InfoSec Club. These two student leaders will interview a panel of cybersecurity professionals with questions collected from fellow students.
 
 Our panelists are Jared Richardson a Cybersecurity Consultant and Manager, Dr. Lisa Yeo former Network Analyst and currenty a University Professor teching InfoSec with an interest in policy, and Julia Fleming a former web developer and currently a penetration tester.
@@ -31,7 +27,7 @@ Agenda:
 - Panel Interview
 - LIVE Q&A with Audience
 
-[![thumbnail for {{page.title}} youtube video]({{page.image | relative_url}})](https://youtu.be/{{page.youtube}} "{{page.title}}")
+![thumbnail for {{page.title}}]({{page.image | relative_url}})
 
 # Resources
 This is a list of resources of interest to Cybersecurity Students and New Professionals
